@@ -1,0 +1,7 @@
+model:
+  l1_units: 128
+  l2_units: 64
+
+training:
+  epochs: 10
+  batch_size: 32
